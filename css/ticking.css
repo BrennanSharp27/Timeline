@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+}
+
+img {
+    padding: 0.5vw;
+    width: 45vw;
+}
+
+.fade-in-image { 
+    animation: fadeIn 27s; 
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
